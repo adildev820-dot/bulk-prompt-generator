@@ -1,0 +1,5 @@
+{
+  "description": "A high-performance bulk prompt generator using the Gemini API to create thousands of unique prompts for any purpose, from AI art to marketing copy, in minutes.",
+  "requestFramePermissions": [],
+  "name": "bulk image prompts generator"
+}
